@@ -1,14 +1,15 @@
 "use client"
 
 import { Globe, Mail, Link2, CircleDot, Camera } from "lucide-react"
+import Image from "next/image"
 
 const footerLinks = {
   navigation: [
     { name: "Home", href: "#hero" },
-    { name: "Studio", href: "#about" },
+    { name: "About", href: "#about" },
     { name: "Projects", href: "#projects" },
     { name: "Services", href: "#services" },
-    { name: "Pricing", href: "#pricing" },
+    { name: "Process", href: "#process" },
     { name: "Contact", href: "#contact" },
   ],
   resources: [
@@ -27,7 +28,7 @@ const socials = [
   { name: "Twitter", icon: Globe, href: "#" },
   { name: "LinkedIn", icon: Link2, href: "#" },
   { name: "Dribbble", icon: CircleDot, href: "#" },
-  { name: "Email", icon: Mail, href: "#" },
+  { name: "Email", icon: Mail, href: "mailto:hello@thegen7.com" },
 ]
 
 export function Footer() {
@@ -37,17 +38,20 @@ export function Footer() {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
           {/* Brand */}
           <div className="lg:col-span-1">
-            <a href="#hero" className="inline-flex items-center gap-1 mb-6">
-              <span className="text-2xl font-bold tracking-tighter text-white">
-                THEGEN7
-              </span>
-              <span className="text-[8px] text-brand font-medium align-super">®</span>
+            <a href="#hero" className="inline-block mb-6">
+              <Image
+                src="/logo-full.png"
+                alt="TheGen7"
+                width={160}
+                height={45}
+                className="object-contain"
+              />
             </a>
             <p className="text-white/40 text-sm leading-relaxed mb-6">
-              Design-driven agency crafting brands and digital experiences for
-              ambitious companies worldwide.
+              AI integration agency building intelligent workflows, chatbots,
+              and automation systems for ambitious companies worldwide.
             </p>
-            <p className="text-white/20 text-xs">© 2026 TheGen7. All rights reserved.</p>
+            <p className="text-white/20 text-xs">&copy; 2026 TheGen7. All rights reserved.</p>
           </div>
 
           {/* Nav */}
@@ -126,11 +130,14 @@ export function Footer() {
         {/* Bottom bar */}
         <div className="border-t border-white/5 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-xs text-white/20">
-            Crafted with precision by TheGen7 Studio
+            Powered by AI, crafted by TheGen7
           </p>
-          <p className="text-xs text-white/20">
-            Chicago, USA &bull; Den Haag, Netherlands
-          </p>
+          <div className="flex items-center gap-2">
+            <Image src="/logo-icon.png" alt="TheGen7" width={20} height={20} className="object-contain opacity-30" />
+            <p className="text-xs text-white/20">
+              Chicago, USA &bull; Den Haag, Netherlands
+            </p>
+          </div>
         </div>
       </div>
     </footer>

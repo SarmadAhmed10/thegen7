@@ -4,6 +4,8 @@ import { useState } from "react"
 import { ScrollReveal } from "@/components/ui/scroll-reveal"
 import { motion } from "framer-motion"
 import { ArrowRight, Send } from "lucide-react"
+import ButtonWithIcon from "@/components/ui/button-with-icon"
+import Image from "next/image"
 
 export function CTA() {
   const [email, setEmail] = useState("")
@@ -15,16 +17,17 @@ export function CTA() {
 
       <div className="relative max-w-4xl mx-auto px-6 lg:px-8 text-center">
         <ScrollReveal>
+          <Image src="/logo-icon.png" alt="TheGen7" width={56} height={56} className="mx-auto mb-6 object-contain" />
           <p className="text-brand font-semibold text-sm uppercase tracking-widest mb-4">
-            Ready to Start?
+            Ready to Automate?
           </p>
           <h2 className="text-4xl md:text-5xl lg:text-7xl font-bold tracking-tight mb-6">
-            Let&apos;s build something{" "}
-            <span className="text-brand">extraordinary</span>
+            Let&apos;s integrate AI into{" "}
+            <span className="text-brand">your business</span>
           </h2>
           <p className="text-xl text-white/50 max-w-xl mx-auto mb-12">
-            Drop us a line and we&apos;ll get back to you within 24 hours.
-            Let&apos;s turn your vision into reality.
+            Book a free consultation and discover how AI can transform
+            your workflows, cut costs, and accelerate growth.
           </p>
         </ScrollReveal>
 
@@ -56,13 +59,9 @@ export function CTA() {
             <a href="mailto:hello@thegen7.com" className="hover:text-brand transition-colors">
               hello@thegen7.com
             </a>
-            <span className="hidden sm:block">•</span>
-            <a href="tel:+13125552468" className="hover:text-brand transition-colors">
-              (312) 555-2468
-            </a>
-            <span className="hidden sm:block">•</span>
+            <span className="hidden sm:block">&bull;</span>
             <a href="#" className="hover:text-brand transition-colors inline-flex items-center gap-1">
-              Book a Call <ArrowRight size={14} />
+              Book a Free Call <ArrowRight size={14} />
             </a>
           </div>
         </ScrollReveal>

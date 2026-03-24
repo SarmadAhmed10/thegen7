@@ -7,34 +7,34 @@ import { Plus, Minus } from "lucide-react"
 
 const faqs = [
   {
-    question: "What services does TheGen7 offer?",
+    question: "What kind of AI solutions does TheGen7 build?",
     answer:
-      "We offer end-to-end digital services including branding, web design, UI/UX design, development, marketing strategy, product launches, and ongoing support. We're a full-service digital agency.",
+      "We build AI chatbots, workflow automation systems, AI agents, data pipelines, predictive analytics dashboards, document processing AI, RAG systems, and custom LLM integrations. If it involves AI and business, we do it.",
   },
   {
-    question: "What types of clients do you work with?",
+    question: "Which industries do you work with?",
     answer:
-      "We work with startups, scaleups, and established brands across technology, e-commerce, finance, real estate, and many other industries. If you have an ambitious vision, we want to hear about it.",
+      "We work across SaaS, e-commerce, healthcare, fintech, legal, real estate, marketing, education, and manufacturing. Our AI solutions are tailored to each industry's unique challenges and regulations.",
   },
   {
-    question: "What does your process look like?",
+    question: "How long does a typical AI integration take?",
     answer:
-      "Our process has four phases: Discovery & Strategy, Design & Development, Testing & Refinement, and Launch & Support. We work closely with you at every stage to ensure the final product exceeds expectations.",
+      "Simple chatbot or automation deployments take 2-4 weeks. Custom AI agent systems take 4-8 weeks. Enterprise-scale integrations with multiple workflows take 8-12 weeks. We always prioritize speed without compromising quality.",
   },
   {
-    question: "How long does a typical project take?",
+    question: "Do I need to have existing data infrastructure?",
     answer:
-      "Websites typically take 6-10 weeks. Full rebrands take 8-12 weeks. Sprint projects are completed in 2 weeks. Timelines vary based on scope, but we always prioritize quality over speed.",
+      "Not necessarily. We can work with your existing data or help you set up the right infrastructure from scratch. We'll assess your data readiness during our free discovery call and recommend the best path forward.",
   },
   {
-    question: "How does your pricing work?",
+    question: "How do you ensure AI accuracy and reliability?",
     answer:
-      "We offer three pricing models: a Starter monthly retainer ($6,000/mo), a Professional monthly retainer ($15,000/mo), and a one-time Sprint package ($10,000). Each includes different levels of support and output.",
+      "We use rigorous testing frameworks, prompt engineering best practices, human-in-the-loop validation, and continuous monitoring. Every AI system we deploy includes built-in guardrails and fallback mechanisms.",
   },
   {
-    question: "Do you provide post-launch support?",
+    question: "What does post-launch support look like?",
     answer:
-      "Absolutely. We provide ongoing maintenance, analytics monitoring, performance optimization, and iterative improvements. We treat every project as a long-term partnership, not a one-off transaction.",
+      "We provide ongoing monitoring, performance optimization, model fine-tuning, and iterative improvements. AI systems get better over time, and we ensure yours keeps improving. We treat every engagement as a long-term partnership.",
   },
 ]
 

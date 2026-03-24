@@ -1,41 +1,42 @@
 "use client"
 
 import { ScrollReveal } from "@/components/ui/scroll-reveal"
+import { Marquee } from "@/components/ui/marquee"
 import { motion } from "framer-motion"
 
 const expertise = [
-  "Branding",
-  "Strategy",
-  "Identity",
-  "UI Design",
-  "UX Design",
-  "Web Design",
-  "Development",
-  "Copywriting",
-  "Design Systems",
+  "AI Chatbots",
+  "Workflow Automation",
+  "LLM Integration",
+  "Data Pipelines",
+  "AI Agents",
+  "Voice AI",
+  "Computer Vision",
+  "NLP Solutions",
+  "RAG Systems",
 ]
 
 const industries = [
-  "Technology & SaaS",
-  "E-commerce",
-  "Finance",
+  "SaaS & Technology",
+  "E-commerce & Retail",
+  "Healthcare",
+  "Finance & Fintech",
   "Real Estate",
-  "Professional Services",
-  "Entertainment",
-  "Sports",
-  "Automotive",
-  "Marketing",
+  "Legal & Compliance",
+  "Marketing & AdTech",
+  "Education",
+  "Manufacturing",
 ]
 
-const awards = [
-  "Awwwards",
-  "Behance",
-  "CSS Design Awards",
-  "Mindsparkle Mag",
-  "Siteinspire",
-  "Typewolf",
-  "Abduzeedo",
-  "Design Week",
+const tools = [
+  "OpenAI / GPT-4",
+  "Claude / Anthropic",
+  "LangChain",
+  "Hugging Face",
+  "Make / Zapier",
+  "n8n",
+  "Pinecone / Weaviate",
+  "AWS / GCP / Azure",
 ]
 
 export function Services() {
@@ -55,7 +56,7 @@ export function Services() {
           {/* Expertise */}
           <ScrollReveal>
             <h3 className="text-sm font-semibold uppercase tracking-widest text-black/30 mb-8">
-              Expertise
+              AI Expertise
             </h3>
             <div className="space-y-4">
               {expertise.map((item) => (
@@ -73,7 +74,7 @@ export function Services() {
           {/* Industries */}
           <ScrollReveal delay={0.15}>
             <h3 className="text-sm font-semibold uppercase tracking-widest text-black/30 mb-8">
-              Industries
+              Industries We Serve
             </h3>
             <div className="space-y-4">
               {industries.map((item) => (
@@ -88,13 +89,13 @@ export function Services() {
             </div>
           </ScrollReveal>
 
-          {/* Awards */}
+          {/* Tech Stack */}
           <ScrollReveal delay={0.3}>
             <h3 className="text-sm font-semibold uppercase tracking-widest text-black/30 mb-8">
-              Award Nominations
+              Tech Stack
             </h3>
             <div className="space-y-4">
-              {awards.map((item) => (
+              {tools.map((item) => (
                 <motion.div
                   key={item}
                   whileHover={{ x: 8 }}
@@ -109,17 +110,16 @@ export function Services() {
 
         {/* Marquee */}
         <ScrollReveal>
-          <div className="mt-24 overflow-hidden border-t border-b border-black/10 py-8">
-            <div className="flex animate-marquee whitespace-nowrap">
-              {[...expertise, ...expertise].map((item, i) => (
-                <span
-                  key={i}
-                  className="text-6xl md:text-8xl font-bold text-black/[0.03] mx-8 tracking-tighter"
-                >
-                  {item}
-                </span>
-              ))}
-            </div>
+          <div className="mt-24 border-t border-b border-black/10 py-8">
+            <Marquee duration={30} pauseOnHover fade fadeAmount={5}>
+              <span className="text-6xl md:text-8xl font-bold text-black/[0.04] mx-8 tracking-tighter whitespace-nowrap">AI Chatbots</span>
+              <span className="text-6xl md:text-8xl font-bold text-black/[0.04] mx-8 tracking-tighter whitespace-nowrap">Workflow Automation</span>
+              <span className="text-6xl md:text-8xl font-bold text-black/[0.04] mx-8 tracking-tighter whitespace-nowrap">LLM Integration</span>
+              <span className="text-6xl md:text-8xl font-bold text-black/[0.04] mx-8 tracking-tighter whitespace-nowrap">AI Agents</span>
+              <span className="text-6xl md:text-8xl font-bold text-black/[0.04] mx-8 tracking-tighter whitespace-nowrap">Data Pipelines</span>
+              <span className="text-6xl md:text-8xl font-bold text-black/[0.04] mx-8 tracking-tighter whitespace-nowrap">Voice AI</span>
+              <span className="text-6xl md:text-8xl font-bold text-black/[0.04] mx-8 tracking-tighter whitespace-nowrap">RAG Systems</span>
+            </Marquee>
           </div>
         </ScrollReveal>
       </div>

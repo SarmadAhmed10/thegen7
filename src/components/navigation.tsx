@@ -3,13 +3,14 @@
 import { useState, useEffect } from "react"
 import { motion, AnimatePresence } from "framer-motion"
 import { Menu, X } from "lucide-react"
+import Image from "next/image"
 
 const navLinks = [
   { name: "Home", href: "#hero" },
-  { name: "Studio", href: "#about" },
+  { name: "About", href: "#about" },
   { name: "Projects", href: "#projects" },
   { name: "Services", href: "#services" },
-  { name: "Pricing", href: "#pricing" },
+  { name: "Process", href: "#process" },
   { name: "Contact", href: "#contact" },
 ]
 
@@ -37,15 +38,28 @@ export function Navigation() {
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
-          <a href="#hero" className="flex items-center gap-1">
-            <span
-              className={`text-2xl font-bold tracking-tighter transition-colors duration-300 ${
-                isScrolled ? "text-black" : "text-white"
-              }`}
-            >
-              THEGEN7
-            </span>
-            <span className="text-[8px] text-brand font-medium align-super">®</span>
+          <a href="#hero" className="flex items-center gap-2">
+            {isScrolled ? (
+              <div className="h-12 px-3 rounded-xl bg-neutral-900 flex items-center justify-center">
+                <Image
+                  src="/logo-full.png"
+                  alt="TheGen7"
+                  width={130}
+                  height={36}
+                  className="object-contain"
+                  priority
+                />
+              </div>
+            ) : (
+              <Image
+                src="/logo-full.png"
+                alt="TheGen7"
+                width={180}
+                height={50}
+                className="object-contain"
+                priority
+              />
+            )}
           </a>
 
           {/* Desktop Nav */}
@@ -69,7 +83,7 @@ export function Navigation() {
               href="#contact"
               className="inline-flex items-center px-6 py-2.5 text-sm font-medium text-white bg-brand rounded-full hover:bg-brand-dark transition-colors"
             >
-              Book a Call
+              Get Started
             </a>
           </div>
 
@@ -111,7 +125,7 @@ export function Navigation() {
                 onClick={() => setIsMobileOpen(false)}
                 className="block w-full text-center px-6 py-3 text-sm font-medium text-white bg-brand rounded-full hover:bg-brand-dark transition-colors"
               >
-                Book a Call
+                Get Started
               </a>
             </div>
           </motion.div>

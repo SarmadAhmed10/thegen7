@@ -1,45 +1,89 @@
 "use client"
 
 import { ScrollReveal } from "@/components/ui/scroll-reveal"
+import { TestimonialsColumn } from "@/components/ui/testimonials-columns"
+import { motion } from "framer-motion"
 import { Star, Award, TrendingUp } from "lucide-react"
-import Image from "next/image"
 
 const testimonials = [
   {
+    text: "TheGen7 built an AI chatbot that handles 80% of our customer inquiries automatically. Response time dropped from hours to seconds.",
+    image: "https://randomuser.me/api/portraits/women/1.jpg",
     name: "Sarah Mitchell",
-    role: "Founder & CEO",
-    company: "Nexus Labs",
-    quote:
-      "TheGen7 transformed our entire brand identity. The team was incredibly strategic and delivered results that exceeded every expectation. Our conversion rate doubled within 3 months.",
-    rating: 5,
-    image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=face",
+    role: "CEO, NovaTech",
   },
   {
+    text: "Their workflow automation saved us 200+ hours per month. The ROI was visible within the first 30 days of deployment.",
+    image: "https://randomuser.me/api/portraits/men/2.jpg",
     name: "Marcus Chen",
-    role: "Head of Marketing",
-    company: "Pulse Digital",
-    quote:
-      "Working with TheGen7 was a game-changer. They understood our vision immediately and executed flawlessly. The website they built for us is the best we've ever had — and the numbers prove it.",
-    rating: 5,
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face",
+    role: "COO, Pulse Digital",
+  },
+  {
+    text: "The AI-powered analytics dashboard they built gives us predictive insights we never had before. Game-changing for our decision making.",
+    image: "https://randomuser.me/api/portraits/women/3.jpg",
+    name: "Amira Hassan",
+    role: "VP Data, ScaleUp Inc",
+  },
+  {
+    text: "TheGen7 integrated AI into our entire sales pipeline. Lead scoring accuracy improved by 45% and our team closes deals faster.",
+    image: "https://randomuser.me/api/portraits/men/4.jpg",
+    name: "James Rodriguez",
+    role: "Head of Sales, Apex",
+  },
+  {
+    text: "Their AI document processing solution eliminated manual data entry completely. What took 3 people now runs on autopilot.",
+    image: "https://randomuser.me/api/portraits/women/5.jpg",
+    name: "Emily Zhang",
+    role: "Operations Lead, Finova",
+  },
+  {
+    text: "The custom AI agent they built for our legal team reviews contracts 10x faster than our previous process. Absolutely incredible.",
+    image: "https://randomuser.me/api/portraits/women/6.jpg",
+    name: "Rachel Kim",
+    role: "General Counsel, LawTech",
+  },
+  {
+    text: "TheGen7 transformed our content production with AI. We produce 5x more high-quality content with the same team size.",
+    image: "https://randomuser.me/api/portraits/men/7.jpg",
+    name: "David Okafor",
+    role: "CMO, GrowthLab",
+  },
+  {
+    text: "Their AI integration into our e-commerce platform increased personalization and boosted conversions by 32% in 3 months.",
+    image: "https://randomuser.me/api/portraits/women/8.jpg",
+    name: "Lena Petrov",
+    role: "E-commerce Director",
+  },
+  {
+    text: "Working with TheGen7 felt like adding an elite AI division to our company. Professional, fast, and the results speak for themselves.",
+    image: "https://randomuser.me/api/portraits/men/9.jpg",
+    name: "Alex Turner",
+    role: "Founder, Velocity AI",
   },
 ]
+
+const firstColumn = testimonials.slice(0, 3)
+const secondColumn = testimonials.slice(3, 6)
+const thirdColumn = testimonials.slice(6, 9)
 
 export function Testimonials() {
   return (
     <section className="py-32 bg-black text-white">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <ScrollReveal>
-          <div className="text-center mb-20">
+          <div className="text-center mb-16">
             <p className="text-brand font-semibold text-sm uppercase tracking-widest mb-4">
-              Reviews
+              Testimonials
             </p>
-            <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-8">
-              Trusted by <span className="text-brand">30+</span> teams
+            <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-6">
+              Trusted by <span className="text-brand">50+</span> businesses
             </h2>
+            <p className="text-white/50 max-w-lg mx-auto text-lg mb-8">
+              See what our clients say about working with TheGen7.
+            </p>
 
             {/* Trust badges */}
-            <div className="flex flex-wrap items-center justify-center gap-8 mt-8">
+            <div className="flex flex-wrap items-center justify-center gap-8">
               <div className="flex items-center gap-2">
                 <Star size={20} className="text-brand fill-brand" />
                 <span className="text-2xl font-bold">4.9</span>
@@ -47,54 +91,27 @@ export function Testimonials() {
               </div>
               <div className="flex items-center gap-2 text-white/60">
                 <Award size={18} className="text-brand" />
-                <span className="text-sm font-medium">Industry Leader</span>
+                <span className="text-sm font-medium">AI Industry Leader</span>
               </div>
               <div className="flex items-center gap-2 text-white/60">
                 <TrendingUp size={18} className="text-brand" />
-                <span className="text-sm font-medium">Top 10%</span>
+                <span className="text-sm font-medium">Top AI Agency 2026</span>
               </div>
             </div>
           </div>
         </ScrollReveal>
 
-        <div className="grid md:grid-cols-2 gap-8">
-          {testimonials.map((testimonial, i) => (
-            <ScrollReveal key={testimonial.name} delay={i * 0.15}>
-              <div className="bg-white/5 rounded-2xl p-8 md:p-10 border border-white/5 hover:border-brand/20 transition-colors">
-                {/* Stars */}
-                <div className="flex gap-1 mb-6">
-                  {Array.from({ length: testimonial.rating }).map((_, j) => (
-                    <Star
-                      key={j}
-                      size={16}
-                      className="text-brand fill-brand"
-                    />
-                  ))}
-                </div>
-
-                <p className="text-lg text-white/70 leading-relaxed mb-8">
-                  &ldquo;{testimonial.quote}&rdquo;
-                </p>
-
-                <div className="flex items-center gap-4">
-                  <Image
-                    src={testimonial.image}
-                    alt={testimonial.name}
-                    width={48}
-                    height={48}
-                    className="rounded-full object-cover"
-                  />
-                  <div>
-                    <p className="font-semibold text-white">{testimonial.name}</p>
-                    <p className="text-sm text-white/40">
-                      {testimonial.role}, {testimonial.company}
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </ScrollReveal>
-          ))}
-        </div>
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
+          viewport={{ once: true }}
+          className="flex justify-center gap-6 [mask-image:linear-gradient(to_bottom,transparent,black_25%,black_75%,transparent)] max-h-[740px] overflow-hidden"
+        >
+          <TestimonialsColumn testimonials={firstColumn} duration={15} />
+          <TestimonialsColumn testimonials={secondColumn} className="hidden md:block" duration={19} />
+          <TestimonialsColumn testimonials={thirdColumn} className="hidden lg:block" duration={17} />
+        </motion.div>
       </div>
     </section>
   )

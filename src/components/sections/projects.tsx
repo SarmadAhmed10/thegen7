@@ -7,39 +7,39 @@ import Image from "next/image"
 
 const projects = [
   {
-    name: "Nexus",
-    year: "2024",
-    category: "Web Design",
-    image: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=600&fit=crop",
+    name: "AI Customer Support Bot",
+    year: "2026",
+    category: "AI Chatbot",
+    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=600&fit=crop",
   },
   {
-    name: "Dash",
-    year: "2024",
-    category: "Branding",
-    image: "https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?w=800&h=600&fit=crop",
+    name: "Sales Pipeline Automation",
+    year: "2026",
+    category: "Workflow Automation",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop",
   },
   {
-    name: "Pulse",
-    year: "2024",
-    category: "Product Launch",
+    name: "Predictive Analytics Dashboard",
+    year: "2025",
+    category: "Data & AI",
+    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop",
+  },
+  {
+    name: "Document Processing AI",
+    year: "2025",
+    category: "AI Automation",
     image: "https://images.unsplash.com/photo-1633356122102-3fe601e05bd2?w=800&h=600&fit=crop",
   },
   {
-    name: "Apex",
-    year: "2023",
-    category: "UI/UX Design",
-    image: "https://images.unsplash.com/photo-1634017839464-5c339afa560d?w=800&h=600&fit=crop",
-  },
-  {
-    name: "Veil",
-    year: "2023",
-    category: "Marketing",
+    name: "AI Content Generation Engine",
+    year: "2025",
+    category: "Generative AI",
     image: "https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?w=800&h=600&fit=crop",
   },
   {
-    name: "Grid",
-    year: "2023",
-    category: "Development",
+    name: "Smart Inventory Management",
+    year: "2025",
+    category: "AI Integration",
     image: "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=800&h=600&fit=crop",
   },
 ]
@@ -55,12 +55,12 @@ export function Projects() {
                 Our Projects
               </p>
               <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-black tracking-tight">
-                Selected work
+                AI solutions <span className="text-brand">delivered</span>
               </h2>
             </div>
             <p className="text-black/50 max-w-md text-lg">
-              We partner with startups, scaleups, and established brands to
-              deliver exceptional digital experiences.
+              We partner with startups and enterprises to deploy AI solutions
+              that automate operations and unlock new revenue streams.
             </p>
           </div>
         </ScrollReveal>
@@ -101,10 +101,10 @@ export function Projects() {
         <ScrollReveal>
           <div className="text-center mt-12">
             <a
-              href="#"
+              href="#contact"
               className="inline-flex items-center gap-2 text-brand font-semibold hover:gap-4 transition-all"
             >
-              View all Projects <ArrowUpRight size={18} />
+              View all Case Studies <ArrowUpRight size={18} />
             </a>
           </div>
         </ScrollReveal>

@@ -7,40 +7,40 @@ import Image from "next/image"
 
 const articles = [
   {
-    title: "How to Choose the Right Web Design Agency in 2025",
-    date: "Oct 15, 2025",
+    title: "How AI Chatbots Are Replacing Traditional Customer Support in 2026",
+    date: "Mar 15, 2026",
+    category: "AI Chatbots",
+    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&h=400&fit=crop",
+  },
+  {
+    title: "5 AI Workflow Automations Every SaaS Company Needs",
+    date: "Mar 8, 2026",
+    category: "Automation",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop",
+  },
+  {
+    title: "Building RAG Systems: The Complete Guide for Businesses",
+    date: "Feb 28, 2026",
+    category: "AI Engineering",
+    image: "https://images.unsplash.com/photo-1633356122102-3fe601e05bd2?w=600&h=400&fit=crop",
+  },
+  {
+    title: "AI Agents vs. Chatbots: What Your Business Actually Needs",
+    date: "Feb 20, 2026",
     category: "Strategy",
     image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop",
   },
   {
-    title: "Measuring the ROI of Your Website Redesign",
-    date: "Oct 8, 2025",
-    category: "Analytics",
-    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop",
-  },
-  {
-    title: "Landing Page Conversion: The Complete Guide",
-    date: "Sep 28, 2025",
-    category: "Marketing",
-    image: "https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?w=600&h=400&fit=crop",
-  },
-  {
-    title: "Building Design Systems That Scale",
-    date: "Sep 20, 2025",
-    category: "Design",
-    image: "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&h=400&fit=crop",
-  },
-  {
-    title: "The Future of Branding in the AI Era",
-    date: "Sep 12, 2025",
-    category: "Branding",
-    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&h=400&fit=crop",
-  },
-  {
-    title: "Why Your Startup Needs a Brand Strategy Before a Website",
-    date: "Sep 5, 2025",
-    category: "Strategy",
+    title: "The ROI of AI Integration: Real Numbers from Real Businesses",
+    date: "Feb 12, 2026",
+    category: "Case Study",
     image: "https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=600&h=400&fit=crop",
+  },
+  {
+    title: "How to Prepare Your Business Data for AI Automation",
+    date: "Feb 5, 2026",
+    category: "Data Strategy",
+    image: "https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?w=600&h=400&fit=crop",
   },
 ]
 
@@ -55,7 +55,7 @@ export function Blog() {
                 Resources
               </p>
               <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-black tracking-tight">
-                Latest <span className="text-brand">articles</span>
+                Latest <span className="text-brand">insights</span>
               </h2>
             </div>
             <a

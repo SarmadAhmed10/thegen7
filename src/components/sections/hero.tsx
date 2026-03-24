@@ -3,14 +3,17 @@
 import { motion } from "framer-motion"
 import { ShaderAnimation } from "@/components/ui/shader-animation"
 import AnimatedTextCycle from "@/components/ui/animated-text-cycle"
-import { ArrowDown, MapPin } from "lucide-react"
+import { SpecialText } from "@/components/ui/special-text"
+import ButtonWithIcon from "@/components/ui/button-with-icon"
+import { ArrowDown } from "lucide-react"
+import Image from "next/image"
 
 const services = [
-  { num: "01", name: "Web Design" },
-  { num: "02", name: "Product Launch" },
-  { num: "03", name: "Customer Research" },
-  { num: "04", name: "Marketing" },
-  { num: "05", name: "Branding" },
+  { num: "01", name: "AI Chatbots" },
+  { num: "02", name: "Workflow Automation" },
+  { num: "03", name: "AI Consulting" },
+  { num: "04", name: "Data Analytics" },
+  { num: "05", name: "Custom AI Solutions" },
 ]
 
 export function Hero() {
@@ -20,7 +23,7 @@ export function Hero() {
       <ShaderAnimation />
 
       {/* Dark overlay for readability */}
-      <div className="absolute inset-0 bg-black/40 z-[1]" />
+      <div className="absolute inset-0 bg-black/50 z-[1]" />
 
       {/* Content */}
       <div className="relative z-10 w-full max-w-7xl mx-auto px-6 lg:px-8 pt-20">
@@ -31,10 +34,12 @@ export function Hero() {
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.2 }}
-              className="flex items-center gap-2 text-white/60 text-sm mb-6"
+              className="flex items-center gap-3 mb-6"
             >
-              <MapPin size={14} />
-              <span>Global Digital Agency — Est. 2024</span>
+              <Image src="/logo-icon.png" alt="TheGen7" width={32} height={32} className="object-contain" />
+              <SpecialText className="text-white/60 text-sm" inView speed={30}>
+                AI-Powered Business Transformation
+              </SpecialText>
             </motion.div>
 
             <motion.h1
@@ -46,11 +51,11 @@ export function Hero() {
               We build{" "}
               <AnimatedTextCycle
                 words={[
-                  "brands",
-                  "products",
-                  "experiences",
-                  "platforms",
-                  "interfaces",
+                  "AI agents",
+                  "workflows",
+                  "chatbots",
+                  "automations",
+                  "intelligence",
                 ]}
                 interval={3000}
                 className="text-brand"
@@ -64,8 +69,9 @@ export function Hero() {
               transition={{ duration: 0.8, delay: 0.6 }}
               className="text-lg text-white/60 max-w-md mb-10"
             >
-              Design-driven agency specializing in digital products, branding,
-              and growth strategies for ambitious companies.
+              AI integration agency specializing in workflow automation,
+              intelligent chatbots, and custom AI solutions that transform
+              how businesses operate and grow.
             </motion.p>
 
             <motion.div
@@ -74,17 +80,14 @@ export function Hero() {
               transition={{ duration: 0.8, delay: 0.8 }}
               className="flex flex-wrap gap-4"
             >
-              <a
-                href="#contact"
-                className="inline-flex items-center px-8 py-4 text-sm font-semibold text-white bg-brand rounded-full hover:bg-brand-dark transition-all hover:scale-105"
-              >
-                I am ready to Book a Call
-              </a>
+              <ButtonWithIcon href="#contact">
+                Book a Free Consultation
+              </ButtonWithIcon>
               <a
                 href="#projects"
                 className="inline-flex items-center px-8 py-4 text-sm font-semibold text-white border border-white/20 rounded-full hover:bg-white/10 transition-all"
               >
-                View Projects
+                View Our Work
               </a>
             </motion.div>
           </div>

@@ -1,42 +1,42 @@
 "use client"
 
 import { ScrollReveal } from "@/components/ui/scroll-reveal"
-import { Search, Palette, TestTube, Rocket } from "lucide-react"
+import { Search, Bot, TestTube, Rocket } from "lucide-react"
 
 const steps = [
   {
     num: "01",
-    title: "Discovery & Strategy",
+    title: "Discovery & AI Audit",
     description:
-      "We start by understanding your business, goals, audience, and competitive landscape. Deep research informs every decision that follows.",
+      "We analyze your business processes, data infrastructure, and goals to identify the highest-impact AI opportunities. No guesswork — just data-driven strategy.",
     icon: Search,
   },
   {
     num: "02",
-    title: "Design & Development",
+    title: "Design & Build",
     description:
-      "Our team crafts pixel-perfect designs and builds them with clean, scalable code. We iterate closely with you at every stage.",
-    icon: Palette,
+      "Our AI engineers design and build custom solutions — from chatbots and automation flows to full AI agent systems. We iterate closely with your team at every stage.",
+    icon: Bot,
   },
   {
     num: "03",
-    title: "Testing & Refinement",
+    title: "Testing & Optimization",
     description:
-      "We rigorously test across devices, gather feedback, and refine until every detail is perfect. No shortcuts, no compromises.",
+      "We rigorously test AI accuracy, edge cases, and performance. We fine-tune models, optimize prompts, and ensure reliability before anything goes live.",
     icon: TestTube,
   },
   {
     num: "04",
-    title: "Launch & Support",
+    title: "Launch & Scale",
     description:
-      "We ensure a smooth launch and provide ongoing support. Your success is our success — we're here for the long haul.",
+      "We deploy to production, monitor performance, and continuously improve. As your business grows, we scale the AI systems to match your ambitions.",
     icon: Rocket,
   },
 ]
 
 export function Process() {
   return (
-    <section className="py-32 bg-neutral-50">
+    <section id="process" className="py-32 bg-neutral-50">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <ScrollReveal>
           <div className="text-center mb-20">
@@ -75,9 +75,9 @@ export function Process() {
         <ScrollReveal>
           <div className="mt-20 max-w-3xl mx-auto text-center">
             <p className="text-xl text-black/50 leading-relaxed">
-              Our approach combines research, strategy, creative direction, and flawless
-              execution. Every project is a partnership — we embed ourselves in your
-              vision and bring it to life with precision and care.
+              Our approach combines deep AI expertise with business strategy.
+              Every project is a partnership — we embed ourselves in your operations
+              and deliver AI solutions that create measurable, lasting impact.
             </p>
           </div>
         </ScrollReveal>

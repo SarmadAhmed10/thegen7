@@ -1,43 +1,43 @@
 "use client"
 
 import { ScrollReveal } from "@/components/ui/scroll-reveal"
-import { Zap, Paintbrush, Users, TrendingUp, DollarSign } from "lucide-react"
+import { Zap, Bot, Users, TrendingUp, Shield } from "lucide-react"
 
 const benefits = [
   {
     num: "01",
-    title: "Fast Delivery",
+    title: "Rapid Deployment",
     description:
-      "We move fast without compromising quality. Most projects are delivered within weeks, not months.",
+      "We move fast. Most AI integrations are live within weeks, not months. Get results while your competitors are still planning.",
     icon: Zap,
   },
   {
     num: "02",
-    title: "Clean Design",
+    title: "Custom AI Solutions",
     description:
-      "Every pixel is intentional. We create designs that are minimal, functional, and timelessly elegant.",
-    icon: Paintbrush,
+      "No cookie-cutter bots. Every AI solution is tailored to your business processes, data, and goals for maximum impact.",
+    icon: Bot,
   },
   {
     num: "03",
-    title: "One Team, All In",
+    title: "Dedicated AI Team",
     description:
-      "You get a dedicated team of designers and developers who are fully invested in your success.",
+      "You get a dedicated team of AI engineers, data scientists, and automation specialists fully invested in your transformation.",
     icon: Users,
   },
   {
     num: "04",
-    title: "Built to Scale",
+    title: "Scalable Architecture",
     description:
-      "Our solutions grow with your business. From MVP to enterprise, we architect for the future.",
+      "Our AI solutions grow with your business. From startup to enterprise scale, we architect systems built for the future.",
     icon: TrendingUp,
   },
   {
     num: "05",
-    title: "Flexible Pricing",
+    title: "Enterprise-Grade Security",
     description:
-      "Whether it's a monthly retainer or a one-off sprint, we have a pricing model that fits your needs.",
-    icon: DollarSign,
+      "Your data is sacred. We build with SOC2 compliance, end-to-end encryption, and strict access controls from day one.",
+    icon: Shield,
   },
 ]
 
